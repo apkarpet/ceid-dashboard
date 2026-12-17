@@ -1,0 +1,531 @@
+{
+ "name": "Απόστολε",
+ "done": {
+  "ai:1fjyfd0": true,
+  "ai:udkpri": true,
+  "ai:x92s9a": true,
+  "ai:943l5q": true,
+  "ai:ajiija": true,
+  "ai:yw267v": true,
+  "ai:q4qr7g": true,
+  "ai:zwr7ij": true,
+  "ai:1afhp8v": true,
+  "databases:tngzll": true,
+  "databases:qtk5b9": true,
+  "databases:e2773": true,
+  "databases:6lg641": true,
+  "databases:192ldzx": true,
+  "databases:93sc6g": true,
+  "databases:63haqa": true,
+  "databases:9cbap1": true,
+  "databases:1y0dkak": true,
+  "databases:3lx4hw": true,
+  "microcomputers:17pjeox": true,
+  "microcomputers:c7tlu6": true,
+  "microcomputers:1kg50qq": true,
+  "microcomputers:kuvs8t": true,
+  "microcomputers:6vpu9z": true,
+  "microcomputers:7hak8w": true,
+  "microcomputers:14ay62f": true,
+  "os:l1qtjs": true,
+  "os:161gacy": true,
+  "os:io3le8": true,
+  "os:6jqn89": true,
+  "os:11lbmxz": true,
+  "os:iu8sg0": true,
+  "os:z1wm46": true,
+  "os:18pvtsv": true,
+  "os:sq4s41": true,
+  "os:12zq0zx": true,
+  "os:q00nya": true,
+  "dsp:72o0zy": true,
+  "dsp:6ojtxy": true,
+  "dsp:ech4u": true,
+  "dsp:b8mw57": true,
+  "dsp:7hm5ld": true,
+  "dsp:p2u3m7": true,
+  "dsp:1gwhxhh": true,
+  "dsp:uh2pxg": true,
+  "dsp:whtv09": true,
+  "dsp:1akrs3n": true,
+  "dsp:vvjacw": true
+ },
+ "study_log": [
+  {
+   "d": "2026-10-01",
+   "c": "dsp",
+   "m": 50,
+   "t": null
+  },
+  {
+   "d": "2026-10-01",
+   "c": "microcomputers",
+   "m": 90,
+   "t": null
+  },
+  {
+   "d": "2026-10-01",
+   "c": "os",
+   "m": 90,
+   "t": null
+  },
+  {
+   "d": "2026-10-02",
+   "c": "databases",
+   "m": 25,
+   "t": null
+  },
+  {
+   "d": "2026-10-02",
+   "c": "ai",
+   "m": 25,
+   "t": null
+  },
+  {
+   "d": "2026-10-02",
+   "c": "os",
+   "m": 25,
+   "t": null
+  },
+  {
+   "d": "2026-10-04",
+   "c": "databases",
+   "m": 90,
+   "t": null
+  },
+  {
+   "d": "2026-10-04",
+   "c": "databases",
+   "m": 90,
+   "t": null
+  },
+  {
+   "d": "2026-10-05",
+   "c": "os",
+   "m": 25,
+   "t": null
+  },
+  {
+   "d": "2026-10-05",
+   "c": "os",
+   "m": 25,
+   "t": null
+  },
+  {
+   "d": "2026-10-05",
+   "c": "microcomputers",
+   "m": 50,
+   "t": null
+  },
+  {
+   "d": "2026-10-06",
+   "c": "dsp",
+   "m": 90,
+   "t": null
+  },
+  {
+   "d": "2026-10-06",
+   "c": "ai",
+   "m": 50,
+   "t": null
+  },
+  {
+   "d": "2026-10-06",
+   "c": "microcomputers",
+   "m": 25,
+   "t": null
+  },
+  {
+   "d": "2026-10-07",
+   "c": "ai",
+   "m": 90,
+   "t": null
+  },
+  {
+   "d": "2026-10-07",
+   "c": "electronics_lab",
+   "m": 25,
+   "t": null
+  },
+  {
+   "d": "2026-10-08",
+   "c": "databases",
+   "m": 90,
+   "t": null
+  },
+  {
+   "d": "2026-10-08",
+   "c": "ai",
+   "m": 25,
+   "t": null
+  },
+  {
+   "d": "2026-10-09",
+   "c": "ai",
+   "m": 50,
+   "t": null
+  },
+  {
+   "d": "2026-10-10",
+   "c": "dsp",
+   "m": 25,
+   "t": null
+  },
+  {
+   "d": "2026-10-11",
+   "c": "microcomputers",
+   "m": 50,
+   "t": null
+  },
+  {
+   "d": "2026-10-12",
+   "c": "databases",
+   "m": 50,
+   "t": null
+  },
+  {
+   "d": "2026-10-12",
+   "c": "ai",
+   "m": 50,
+   "t": null
+  },
+  {
+   "d": "2026-10-12",
+   "c": "ai",
+   "m": 50,
+   "t": null
+  },
+  {
+   "d": "2026-10-14",
+   "c": "databases",
+   "m": 25,
+   "t": null
+  },
+  {
+   "d": "2026-10-15",
+   "c": "os",
+   "m": 90,
+   "t": null
+  },
+  {
+   "d": "2026-10-15",
+   "c": "os",
+   "m": 90,
+   "t": null
+  },
+  {
+   "d": "2026-10-16",
+   "c": "ai",
+   "m": 50,
+   "t": null
+  },
+  {
+   "d": "2026-10-17",
+   "c": "electronics_lab",
+   "m": 25,
+   "t": null
+  },
+  {
+   "d": "2026-10-17",
+   "c": "ai",
+   "m": 90,
+   "t": null
+  },
+  {
+   "d": "2026-10-18",
+   "c": "ai",
+   "m": 50,
+   "t": null
+  },
+  {
+   "d": "2026-10-20",
+   "c": "os",
+   "m": 25,
+   "t": null
+  },
+  {
+   "d": "2026-10-20",
+   "c": "ai",
+   "m": 50,
+   "t": null
+  },
+  {
+   "d": "2026-10-20",
+   "c": "os",
+   "m": 90,
+   "t": null
+  },
+  {
+   "d": "2026-10-21",
+   "c": "ai",
+   "m": 25,
+   "t": null
+  },
+  {
+   "d": "2026-10-21",
+   "c": "os",
+   "m": 90,
+   "t": null
+  },
+  {
+   "d": "2026-10-22",
+   "c": "databases",
+   "m": 50,
+   "t": null
+  },
+  {
+   "d": "2026-10-23",
+   "c": "electronics_lab",
+   "m": 50,
+   "t": null
+  },
+  {
+   "d": "2026-10-25",
+   "c": "os",
+   "m": 25,
+   "t": null
+  },
+  {
+   "d": "2026-10-25",
+   "c": "ai",
+   "m": 25,
+   "t": null
+  },
+  {
+   "d": "2026-10-27",
+   "c": "os",
+   "m": 90,
+   "t": null
+  },
+  {
+   "d": "2026-10-28",
+   "c": "dsp",
+   "m": 90,
+   "t": null
+  },
+  {
+   "d": "2026-10-28",
+   "c": "os",
+   "m": 25,
+   "t": null
+  },
+  {
+   "d": "2026-10-29",
+   "c": "microcomputers",
+   "m": 50,
+   "t": null
+  },
+  {
+   "d": "2026-10-30",
+   "c": "ai",
+   "m": 90,
+   "t": null
+  },
+  {
+   "d": "2026-10-30",
+   "c": "microcomputers",
+   "m": 90,
+   "t": null
+  },
+  {
+   "d": "2026-10-31",
+   "c": "os",
+   "m": 50,
+   "t": null
+  },
+  {
+   "d": "2026-11-03",
+   "c": "ai",
+   "m": 25,
+   "t": null
+  },
+  {
+   "d": "2026-11-03",
+   "c": "databases",
+   "m": 25,
+   "t": null
+  },
+  {
+   "d": "2026-11-04",
+   "c": "ai",
+   "m": 25,
+   "t": null
+  },
+  {
+   "d": "2026-11-04",
+   "c": "os",
+   "m": 50,
+   "t": null
+  },
+  {
+   "d": "2026-11-05",
+   "c": "os",
+   "m": 25,
+   "t": null
+  },
+  {
+   "d": "2026-11-09",
+   "c": "dsp",
+   "m": 90,
+   "t": null
+  },
+  {
+   "d": "2026-11-09",
+   "c": "os",
+   "m": 25,
+   "t": null
+  },
+  {
+   "d": "2026-11-09",
+   "c": "microcomputers",
+   "m": 50,
+   "t": null
+  },
+  {
+   "d": "2026-11-10",
+   "c": "os",
+   "m": 25,
+   "t": null
+  },
+  {
+   "d": "2026-11-11",
+   "c": "ai",
+   "m": 25,
+   "t": null
+  },
+  {
+   "d": "2026-11-11",
+   "c": "os",
+   "m": 90,
+   "t": null
+  },
+  {
+   "d": "2026-11-12",
+   "c": "dsp",
+   "m": 25,
+   "t": null
+  },
+  {
+   "d": "2026-11-15",
+   "c": "dsp",
+   "m": 50,
+   "t": null
+  },
+  {
+   "d": "2026-11-15",
+   "c": "dsp",
+   "m": 25,
+   "t": null
+  },
+  {
+   "d": "2026-11-17",
+   "c": "databases",
+   "m": 50,
+   "t": null
+  },
+  {
+   "d": "2026-11-17",
+   "c": "microcomputers",
+   "m": 90,
+   "t": null
+  },
+  {
+   "d": "2026-11-17",
+   "c": "os",
+   "m": 25,
+   "t": null
+  },
+  {
+   "d": "2026-11-18",
+   "c": "dsp",
+   "m": 50,
+   "t": null
+  },
+  {
+   "d": "2026-11-18",
+   "c": "ai",
+   "m": 90,
+   "t": null
+  },
+  {
+   "d": "2026-11-19",
+   "c": "dsp",
+   "m": 25,
+   "t": null
+  },
+  {
+   "d": "2026-11-19",
+   "c": "microcomputers",
+   "m": 90,
+   "t": null
+  },
+  {
+   "d": "2026-11-20",
+   "c": "ai",
+   "m": 25,
+   "t": null
+  },
+  {
+   "d": "2026-11-21",
+   "c": "os",
+   "m": 25,
+   "t": null
+  },
+  {
+   "d": "2026-11-21",
+   "c": "microcomputers",
+   "m": 90,
+   "t": null
+  },
+  {
+   "d": "2026-11-22",
+   "c": "ai",
+   "m": 25,
+   "t": null
+  },
+  {
+   "d": "2026-11-22",
+   "c": "ai",
+   "m": 25,
+   "t": null
+  },
+  {
+   "d": "2026-11-23",
+   "c": "ai",
+   "m": 25,
+   "t": null
+  },
+  {
+   "d": "2026-11-23",
+   "c": "databases",
+   "m": 50,
+   "t": null
+  },
+  {
+   "d": "2026-11-23",
+   "c": "databases",
+   "m": 50,
+   "t": null
+  },
+  {
+   "d": "2026-11-24",
+   "c": "dsp",
+   "m": 50,
+   "t": null
+  },
+  {
+   "d": "2026-11-24",
+   "c": "ai",
+   "m": 50,
+   "t": null
+  },
+  {
+   "d": "2026-11-25",
+   "c": "databases",
+   "m": 25,
+   "t": null
+  }
+ ],
+ "hidden": {},
+ "timer": null
+}

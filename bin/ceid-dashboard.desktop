@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Name=CEID Dashboard
+Comment=Deadlines, timetable, study plan and grades for CEID (local)
+Exec=ceid-dashboard
+Terminal=false
+Type=Application
+Icon=ceid-dashboard
+Categories=Education;Office;
+StartupNotify=true

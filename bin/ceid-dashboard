@@ -1,0 +1,48 @@
+#!/bin/sh
+# CEID dashboard: start the local server (127.0.0.1 only) if needed, then open it as an app window.
+#   ceid-dashboard               open the dashboard
+#   ceid-dashboard --demo        open it on invented data (no accounts, no setup, separate port)
+#   ceid-dashboard --server-only start the server without opening a window (used by the widget)
+#   ceid-dashboard --stop        stop the server
+#   ceid-dashboard --widget show|hide|toggle|reset|always|empty   control the desktop widget
+BOT=$(dirname "$(dirname "$(readlink -f "$0")")")
+DIR="$BOT/dashboard"
+PY="$BOT/venv/bin/python"; [ -x "$PY" ] || PY=python3
+LOG="$DIR/server.log"
+if [ "$1" = "--demo" ]; then
+  export CEID_DEMO=1 CEID_DASH_PORT="${CEID_DASH_PORT:-47816}"
+  LOG="$DIR/demo.log"
+fi
+PORT="${CEID_DASH_PORT:-47815}"
+URL="http://127.0.0.1:$PORT/"
+
+if [ "$1" = "--widget" ]; then
+  case "$2" in
+    show|hide|toggle|reset|refresh) exec quickshell ipc -p /usr/share/omarchy/shell call ceid-widget "$2" ;;
+    always|empty) exec quickshell ipc -p /usr/share/omarchy/shell call ceid-widget setMode "$2" ;;
+    *) echo "usage: ceid-dashboard --widget show|hide|toggle|reset|always|empty"; exit 2 ;;
+  esac
+fi
+
+if [ "$1" = "--stop" ]; then
+  pkill -f "$DIR/server.py" && echo "stopped" || echo "not running"
+  exit 0
+fi
+
+if ! curl -fsS -m 1 "${URL}api/ping" >/dev/null 2>&1; then
+  setsid "$PY" -I "$DIR/server.py" >"$LOG" 2>&1 < /dev/null &
+  i=0
+  while [ $i -lt 40 ]; do
+    curl -fsS -m 1 "${URL}api/ping" >/dev/null 2>&1 && break
+    sleep 0.1; i=$((i+1))
+  done
+fi
+
+if [ "$1" = "--server-only" ]; then exit 0; fi
+if command -v omarchy-launch-webapp >/dev/null 2>&1; then
+  exec omarchy-launch-webapp "$URL"
+elif command -v chromium >/dev/null 2>&1; then
+  exec setsid chromium --app="$URL" >/dev/null 2>&1
+else
+  exec xdg-open "$URL"
+fi

@@ -1,0 +1,19 @@
+{
+ "_about": "Dates and class times that exist only in free text (announcements, emails). Every entry names its source.",
+ "semester": {
+  "start": "2026-10-01",
+  "end": "2027-01-15",
+  "exams_until": "2027-02-28",
+  "breaks": [["2026-12-24", "2027-01-06", "Διακοπές Χριστουγέννων"]],
+  "labs_end": {"dsp": "2026-12-17", "electronics_lab": "2026-12-15"}
+ },
+ "weekly": [
+  {"id": "os-thu", "course": "os", "kind": "lecture", "day": 4, "start": "17:00", "end": "19:00",
+   "room": "Αίθουσα Γ", "source": "Ανακοίνωση ΛΣ 19/11/2026", "confidence": "confirmed"}
+ ],
+ "events": [
+  {"id": "dblab-select", "course": "databases", "kind": "exam", "date": "2026-12-07", "start": null, "end": null,
+   "title": "Εργ. ΒΔ: εξέταση Select", "room": "ΥΚ", "source": "Ανακοίνωση Εργ. ΒΔ 13/11/2026",
+   "note": "Η ώρα δεν έχει ανακοινωθεί."}
+ ]
+}

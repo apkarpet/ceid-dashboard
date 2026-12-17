@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="el">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CEID</title>
+<link rel="stylesheet" href="app.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23007AFF'/%3E%3Cpath d='M9 11h14M9 16h14M9 21h9' stroke='white' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E">
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-in">
+    <div class="brand">
+      <span class="date" id="eyebrow"></span>
+      <h1 id="today-title">Dashboard</h1>
+    </div>
+    <div class="status">
+      <span id="status-line"></span>
+      <button id="cmdk" class="btn icon" type="button" title="Αναζήτηση (Ctrl+K)" aria-label="Αναζήτηση"><svg viewBox="0 0 20 20" width="15" height="15" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.75" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M13 13l4 4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg><kbd>Ctrl K</kbd></button>
+      <button id="sync" class="btn" type="button" title="Φέρνει ξανά βαθμούς (eclass) και πρόγραμμα (Google Calendar)">Ανανέωση</button>
+      <button id="theme" class="btn icon" type="button" aria-label="Θέμα">
+        <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><circle cx="10" cy="10" r="7.25" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10 2.75a7.25 7.25 0 0 1 0 14.5z" fill="currentColor"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="wrap">
+    <nav class="seg" role="tablist" aria-label="Ενότητες">
+      <a href="#dash" data-tab="dash" role="tab">Dashboard</a>
+      <a href="#today" data-tab="today" role="tab">Σήμερα</a>
+      <a href="#study" data-tab="study" role="tab">Μελέτη</a>
+      <a href="#calendar" data-tab="calendar" role="tab">Ημερολόγιο</a>
+      <a href="#grades" data-tab="grades" role="tab">Βαθμοί</a>
+      <a href="#news" data-tab="news" role="tab">Ανακοινώσεις</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div id="err" class="alert" hidden></div>
+  <section id="tab-dash" class="tab"></section>
+  <section id="tab-today" class="tab" hidden></section>
+  <section id="tab-study" class="tab" hidden></section>
+  <section id="tab-calendar" class="tab" hidden></section>
+  <section id="tab-grades" class="tab" hidden></section>
+  <section id="tab-news" class="tab" hidden></section>
+</main>
+
+<footer class="wrap foot">
+  Από <code>ceid-update</code> (eclass, email), το Google Calendar σου και τους οδηγούς μελέτης.
+  Ημερομηνίες από ελεύθερο κείμενο: <code>.ceid-bot/dashboard/curated.json</code>.
+</footer>
+<dialog id="palette" aria-label="Αναζήτηση"><div class="pal"><input id="pal-in" placeholder="Μάθημα, σημειώσεις, προθεσμία, ενέργεια…" autocomplete="off" spellcheck="false" aria-label="Αναζήτηση"><div id="pal-list" role="listbox"></div><div class="pal-foot"><span>↑↓ επιλογή</span><span>↵ άνοιγμα</span><span>esc κλείσιμο</span></div></div></dialog>
+<dialog id="prog-dlg" aria-label="Βαθμολογία από progress"><div id="prog-sheet" class="sheet"></div></dialog>
+<script src="app.js"></script>
+<script src="extras.js"></script>
+</body>
+</html>

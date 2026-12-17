@@ -1,0 +1,4 @@
+#!/bin/sh
+# CEID update: eclass + academic email -> report, downloaded files, state.json
+BOT=$(dirname "$(dirname "$(readlink -f "$0")")")
+exec "$BOT/venv/bin/python" -I "$BOT/ceid_update.py" "$@"

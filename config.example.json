@@ -1,0 +1,25 @@
+{
+  "username": "up1234567",
+  "keyring_service": "ceid-eclass",
+  "imap_host": "imap.ac.upatras.gr",
+  "imap_folders": ["INBOX"],
+  "mark_emails_read": true,
+  "timezone": "Europe/Athens",
+  "semester_folder": "5.semester",
+  "baseline_since": "2026-09-20",
+  "email_since": "2026-10-01",
+  "max_download_mb": 200,
+  "eclass_subfolder": "eclass",
+  "google_calendar": false,
+  "google_calendar_name": "CEID",
+  "courses": {
+    "CEID1135": {"folder": "5.semester/os",              "keywords": ["Λειτουργικά", "CEID1135", "operating systems"]},
+    "CEID1104": {"folder": "5.semester/ai",              "keywords": ["Τεχνητή Νοημοσύνη", "ΤΕΧΝΗΤΗ ΝΟΗΜΟΣΥΝΗ", "CEID1104", "artificial intelligence"]},
+    "CEID1071": {"folder": "5.semester/microcomputers",  "keywords": ["Μικροϋπολογιστ", "CEID1071", "microcomputer"]},
+    "CEID1056": {"folder": "5.semester/databases",       "keywords": ["Βάσεις Δεδομένων", "CEID1056", "databases"]},
+    "CEID1124": {"folder": "5.semester/databases/Lab",   "keywords": ["Εργαστήριο Βάσεων", "CEID1124", "database lab"]},
+    "CEID1116": {"folder": "5.semester/dsp",             "keywords": ["Ψηφιακή Επεξεργασία", "CEID1116", "DSP"]},
+    "CEID1194": {"folder": "5.semester/dsp/Lab",         "keywords": ["Εργαστήριο Ψηφιακής", "CEID1194", "DSP lab"]},
+    "CEID1451": {"folder": "5.semester/electronics_lab", "keywords": ["Ηλεκτρονικών", "CEID1451", "electronics lab"]}
+  }
+}

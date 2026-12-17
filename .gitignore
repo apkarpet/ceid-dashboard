@@ -1,0 +1,24 @@
+# Personal data: produced on your machine, never committed
+config.json
+state.json
+last_report.md
+reports/
+google_client.json
+google_token.json
+dashboard/user.json
+dashboard/user.demo.json
+dashboard/curated.json
+dashboard/grades.json
+dashboard/transcript.json
+dashboard/progress_raw.json
+dashboard/gcal_cache.json
+dashboard/gcal_seed.ics
+dashboard/guides_cache.json
+study/
+*.log
+*.tmp
+.lock
+
+# Python
+venv/
+__pycache__/

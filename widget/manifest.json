@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "apkarpet.ceid-widget",
+  "name": "CEID widget",
+  "version": "1.0.0",
+  "author": "apkarpet",
+  "description": "Desktop widget for the local CEID dashboard: next class, today's timeline, deadlines, study progress",
+  "kinds": ["service"],
+  "entryPoints": { "service": "Widget.qml" }
+}
