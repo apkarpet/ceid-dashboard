@@ -261,4 +261,4 @@ docs/STUDY-GUIDES.md      format of the weekly study plans
 Made by [Apostolos Karpetas](https://github.com/apkarpet), CEID student.
 Unofficial project, not affiliated with or endorsed by the University of Patras.
 
-© 2026 Apostolos Karpetas. All rights reserved.
+© 2026 Apostolos Karpetas. All rights reserved. You may read the code and run it for yourself, but not reuse it: see [LICENSE](LICENSE).
